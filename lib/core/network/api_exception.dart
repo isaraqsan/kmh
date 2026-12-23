@@ -53,3 +53,16 @@ class CacheException implements Exception {
   final String message;
   const CacheException({this.message = 'Cache error occurred'});
 }
+
+class InvalidCredentialsException implements Exception {
+  final String message;
+  final int statusCode;
+
+  const InvalidCredentialsException({
+    this.message = 'Username atau password salah',
+    this.statusCode = 401,
+  });
+
+  @override
+  String toString() => 'InvalidCredentialsException(message: $message)';
+}
