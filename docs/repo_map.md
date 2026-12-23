@@ -14,6 +14,7 @@ Update setiap menambah/mengubah/menghapus feature. Satu baris per feature.
 | splash | - | - | `presentation/pages/splash_page.dart` | `StatefulWidget`, animasi splash, navigasi ke home lewat GoRouter |
 | home | - | - | `presentation/pages/home_page.dart` | `StatelessWidget`, halaman UI utama tanpa Bloc/use case |
 | auth | `datasources/`, `models/`, `repositories/` | `entities/`, `repositories/`, `usecases/` | `bloc/`, `pages/` | Global AuthBloc, dummy login 800 ms, sesi tersimpan di flutter_secure_storage |
+| touring | `datasources/`, `models/`, `repositories/`, `services/`, `utils/` | `entities/`, `repositories/`, `usecases/` | `bloc/`, `pages/` | Tracking live, riwayat, detail rute, statistik, grafik kecepatan, GPX/CSV, export share |
 
 ## Core & shared
 - `lib/core/`: config, constants, di, error, extensions, network, observers, router, theme, usecase, utils.

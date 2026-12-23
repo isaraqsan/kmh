@@ -15,7 +15,8 @@ void main() {
   testWidgets('App builds', (WidgetTester tester) async {
     await configureDependencies();
     await tester.pumpWidget(const App());
-    await tester.pump();
+    await tester.pump(const Duration(seconds: 2));
+    await tester.pumpAndSettle();
 
     expect(find.byType(MaterialApp), findsOneWidget);
   });
